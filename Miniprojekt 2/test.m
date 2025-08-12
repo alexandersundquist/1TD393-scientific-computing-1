@@ -1,0 +1,1 @@
+[Q,e,n] = myIntegralAuto(@(x) integrand(997,10, 10,x), 0, 10, 0.001);
